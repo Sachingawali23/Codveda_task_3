@@ -1,0 +1,24 @@
+// BUTTON INTERACTION
+const button = document.getElementById("btn");
+const message = document.getElementById("message");
+
+button.addEventListener("click", function () {
+    message.textContent = "Button clicked successfully!";
+});
+
+// FORM VALIDATION
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+
+    if (name === "" || email === "") {
+        alert("Please fill all fields");
+    } else {
+        alert("Form submitted successfully");
+        form.reset();
+    }
+});
